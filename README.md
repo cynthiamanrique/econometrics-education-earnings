@@ -1,2 +1,2 @@
 # econometrics-education-earnings
-Econometric analysis of the relationship between education and earnings using Stata, multiple linear regression, hypothesis testing, and a random sample of 100,000 observations.
+Econometric analysis of educational attainment, gender, and annual earnings using Stata, five OLS regression specifications, and 100,000 observations from IPUMS CPS data.
